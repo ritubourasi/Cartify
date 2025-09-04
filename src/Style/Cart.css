@@ -1,0 +1,132 @@
+.cart_page {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 97vw;
+  background-color: #f9f9f9;
+}
+
+.cart_page h2 {
+  color: #333;
+}
+
+.cart_item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cart_img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.cart_details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cart_details button{
+  width: fit-content;
+  padding: 6px 20px;
+  border: none;
+}
+
+.cart_details p {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.totals {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 18px !important;
+}
+
+.qty_control {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.qty_control span {
+  margin: 0 10px;
+  font-size: 16px;
+  color: #555;
+}
+
+.qty_control button {
+  padding: 5px 12px;
+  margin: 0 5px;
+  border: none;
+  background: #ff9900;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  /* transition:  background 0.2s; */
+}
+
+.qty_control button:hover {
+  background: #e68a00;
+}
+
+.subtotal_box {
+  margin-top: auto;
+  padding: 20px;
+  background: #fff;
+  border-top: 2px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
+
+.subtotal_box h3 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.subtotal_box span {
+  font-weight: bold;
+  color: #b12704; 
+}
+
+.checkout_btn {
+  /* width: 100%; */
+  padding: 12px;
+  font-size: 16px;
+  background: #ff9900;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  /* transition: background 0.2s; */
+}
+
+.checkout_btn:hover {
+  background: #e68a00;
+}
